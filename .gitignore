@@ -1,0 +1,22 @@
+# Unreal Engine generated output
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+# Local project/editor files
+.vs/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+
+# Local plugin packages and archives
+PluginBuilds/
+*.zip
+
+# Build logs and temporary files
+*.log
+*.tmp

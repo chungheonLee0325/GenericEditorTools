@@ -1,0 +1,19 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "0.1.0",
+    "FriendlyName": "Widget Layout Preview",
+    "Description": "Compose and preview standard UUserWidget blueprints in editor-only layout profiles.",
+    "Category": "Editor",
+    "CreatedBy": "Generic Editor Tools",
+    "CanContainContent": false,
+    "IsBetaVersion": true,
+    "Installed": false,
+    "Modules": [
+        {
+            "Name": "WidgetLayoutPreviewEditor",
+            "Type": "Editor",
+            "LoadingPhase": "Default"
+        }
+    ]
+}
